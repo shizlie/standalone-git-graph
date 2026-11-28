@@ -90,7 +90,7 @@ export function buildWebviewHtml(opts: {
 
   const numRepos = Object.keys(viewState.repos).length;
   const palette = theme === "light" ? THEME_LIGHT : THEME_DARK;
-  let colorVars = "";
+  let colorVars = `color-scheme:${theme};`;
   for (const [k, v] of Object.entries(palette)) colorVars += `${k}:${v};`;
   for (let i = 0; i < viewState.graphColours.length; i++) {
     colorVars += `--git-graph-color${i}:${viewState.graphColours[i]};`;
